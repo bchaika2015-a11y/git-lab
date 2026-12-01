@@ -8,6 +8,8 @@ int main() {
 
     cout << "My first Git project." << endl;
 
+    cout << "Feature 01 is working!" << endl;
+
     return 0;
 
 }
